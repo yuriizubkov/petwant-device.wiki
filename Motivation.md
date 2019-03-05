@@ -1,5 +1,5 @@
 # Vulnerabilities
-Original IP Camera module has a bunch of known vulnurabilities. [You can read great article about that here](https://pierrekim.github.io/blog/2017-03-08-camera-goahead-0day.html). Based on the same chip with the same Firmware.
+Original IP Camera module has a bunch of known vulnerabilities. [You can read great article about that here](https://pierrekim.github.io/blog/2017-03-08-camera-goahead-0day.html). Based on the same chip with the same Firmware.
 
 Found hardcoded accounts:
 
@@ -27,7 +27,7 @@ By the way, Android app has a check if your phone is rooted or not, ask yourself
 
 # Lack of functionality
 
-- "Cloud" is just a PHP script on some server. So i don't know how long it will stay online.
+- "Cloud" is just a PHP script on some server. So I don't know how long it will stay online.
 
 - You don't have access to any functions of your device without that "cloud", or even from LAN when internet is disconnected.
 
