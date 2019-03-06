@@ -97,6 +97,7 @@ To start manual feeding (right now) without saving schedule entry:
 New message marker | Message type | Message data length |Data
 -------------------| -------------|---------------------|-----
 FF FF | 01 | 0A | 00 00 00 0D 2B 01 00 01 00 0A
+
 You need to specify your current time in UTC, set the state flag as 0x01) and entry index as 0x00. The example above is written for the current time 13:43 (UTC). One portion of feed will be dispensed.
 
 ## Response message to manual feeding command (MCU -> Camera)
