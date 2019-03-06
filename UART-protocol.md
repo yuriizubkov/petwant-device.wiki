@@ -4,6 +4,7 @@ Petwant PF-103 MCU (ZEN3309A) uses binary UART protocol to communicate with serv
 All messages starting with two bytes `0xFF 0xFF` or sometimes with `0xFF 0xFC` (some kind of timing error?), followed by message header of two bytes, where you can get message type and message data part length, then follows data bytes with length from the header:
 
 For example, common structure for all messages:
+
 New message marker | Message type | Message data length |Data
 -------------------| -------------|---------------------|-----
 FF FF | 06 | 06 | 3B 02 06 0E 37 0A
@@ -12,12 +13,14 @@ FF FF | 09 | 01 | 00
 # Messages
 ## "Ping" message (MCU -> Camera)
 MCU sends this message every 6 seconds or so, you should respond to this message with "Response to 'Ping' message". If you will not respond, it stops sending periodic time messages (low power usage mode?).
+
 New message marker | Message type | Message data length |Data
 -------------------| -------------|---------------------|-----
 FF FF | 06 | 01 | AA
 
 ## Response to "Ping" message (Camera -> MCU)
 MCU sends "Ping" message every 6 seconds or so, you should respond with this message. If you will not respond, MCU stops sending periodic time messages (low power usage mode?).
+
 New message marker | Message type | Message data length |Data
 -------------------| -------------|---------------------|-----
 FF FF | 09 | 01 | 00
@@ -39,6 +42,7 @@ Date and Time in UTC format. You need to send message with that format back to t
 
 ## Response to Date and Time message (MCU -> Camera)
 MCU sends this message as response to "Date and Time message" to indicate that date and time was set.
+
 New message marker | Message type | Message data length |Data
 -------------------| -------------|---------------------|-----
 FF FF | 06 | 01 | 01
@@ -50,6 +54,7 @@ FF FF | 02 | 01 | 00
 
 ## Response message for one schedule entry (MCU -> Camera)
 MCU will send you four of this messages for each of schedule entry as a response on "Schedule request" message.
+
 New message marker | Message type | Message data length |Data
 -------------------| -------------|---------------------|-----
 FF FF | 02 | 0A | 00 00 00 07 00 32 00 11 01 0A
