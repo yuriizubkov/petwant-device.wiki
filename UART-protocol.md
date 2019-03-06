@@ -77,6 +77,7 @@ So according to the data format above you can edit one schedule entry like that:
 New message marker | Message type | Message data length |Data
 -------------------| -------------|---------------------|-----
 FF FF | 01 | 0A | 00 00 00 07 00 1E 00 11 01 02
+
 The schedule entry with index 1 will be set to 7:00 (UTC), 3 portion of feed will be dispensed and the file with index 2 will be played. Entry state - enabled.
 
 To disable this entry, send it to MCU like that:
